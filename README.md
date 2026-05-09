@@ -1,0 +1,2 @@
+# Lab10
+This lab focuses on implementing a Support Vector Machine (SVM) model for classification using the Iris dataset. The process includes data exploration and visualization to better understand the dataset, followed by splitting the data into training and testing sets. The SVM model is then trained and evaluated using classification metrics such as the confusion matrix and classification report. In addition, hyperparameter tuning is applied using GridSearchCV to optimize model performance and compare the results before and after tuning.
